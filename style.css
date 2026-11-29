@@ -1633,3 +1633,14 @@ address { font-style: normal; }
     background: linear-gradient(160deg, #111 0%, #1c1c1c 60%, #8b0000 60%, #c0392b 100%); }
   .hb-arrow { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 8px; }
 }
+
+/* ===== よくある質問 ===== */
+.faq-list { max-width: 820px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid var(--gray-200); }
+.faq-item summary { cursor: pointer; list-style: none; position: relative; padding: 18px 40px 18px 0; font-weight: 700; font-size: 1rem; color: var(--navy); }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::before { content: "Q"; color: var(--red); font-family: var(--font-en); margin-right: 10px; }
+.faq-item summary::after { content: "+"; position: absolute; right: 8px; top: 50%; transform: translateY(-50%); color: var(--red); font-size: 1.4rem; transition: transform var(--transition); }
+.faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq-item p { padding: 0 0 18px 26px; color: var(--gray-700); line-height: 1.9; font-size: .95rem; }
+.faq-item a { color: var(--red); text-decoration: underline; }
