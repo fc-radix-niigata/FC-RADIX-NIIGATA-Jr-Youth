@@ -1658,3 +1658,17 @@ address { font-style: normal; }
 @media (max-width: 768px) {
   .store-banner { background: linear-gradient(160deg, #0d1b2a 0%, #13283d 60%, #8b0000 60%, #c0392b 100%); }
 }
+/* 項目が多いので、中くらいの幅ではメニューを詰めてロゴを折らない */
+.logo { flex-shrink: 0; white-space: nowrap; }
+@media (min-width: 769px) and (max-width: 1180px) {
+  .main-nav ul { gap: 2px; }
+  .main-nav a { padding: 8px 7px; font-size: .76rem; letter-spacing: .02em; }
+  .main-nav a.nav-site, .nav-store { padding: 5px 10px !important; }
+  .nav-contact { padding: 8px 12px !important; }
+}
+@media (min-width: 769px) and (max-width: 1000px) {
+  .logo-name { display: none; }
+  .main-nav a { padding: 8px 5px; font-size: .72rem; letter-spacing: 0; }
+  .main-nav a.nav-site, .nav-store { padding: 5px 8px !important; }
+  .nav-contact { padding: 8px 10px !important; }
+}
