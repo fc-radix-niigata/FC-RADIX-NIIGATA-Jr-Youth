@@ -28,7 +28,7 @@ dots.forEach(dot => {
   });
 });
 
-startSlider();
+if (slides.length > 1) startSlider();
 
 // ===== HAMBURGER MENU =====
 const hamburger = document.getElementById('hamburger');
