@@ -1672,3 +1672,30 @@ address { font-style: normal; }
   .main-nav a.nav-site, .nav-store { padding: 5px 8px !important; }
   .nav-contact { padding: 8px 10px !important; }
 }
+
+/* ===== メニュー右端のボタン（スクール・RADIX STORE・CONTACT）を同じ形にそろえる 12/10 ===== */
+.main-nav a.nav-site, .main-nav a.nav-store, .main-nav a.nav-contact {
+  display: inline-flex; align-items: center; justify-content: center;
+  height: 34px; min-width: 96px; padding: 0 16px !important;
+  border-radius: 999px !important; border: 1px solid transparent;
+  font-size: .78rem; letter-spacing: .06em; white-space: nowrap; box-sizing: border-box;
+}
+.main-nav a.nav-site    { border-color: rgba(255,255,255,.55) !important; color: #fff !important; }
+.main-nav a.nav-store   { border-color: var(--gold) !important; color: var(--gold) !important; }
+.main-nav a.nav-contact { border-color: var(--red) !important; }
+.main-nav li:has(> a.nav-site) { margin-left: 10px; }
+.main-nav ul { align-items: center; }
+.main-nav ul li:has(> a.nav-site), .main-nav ul li:has(> a.nav-store), .main-nav ul li:has(> a.nav-contact) { margin-right: 4px; }
+@media (min-width: 769px) and (max-width: 1180px) {
+  .main-nav a.nav-site, .main-nav a.nav-store, .main-nav a.nav-contact { min-width: 0; height: 30px; padding: 0 10px !important; font-size: .72rem; letter-spacing: .02em; }
+  .main-nav li:has(> a.nav-site) { margin-left: 4px; }
+  .main-nav ul li:has(> a.nav-site), .main-nav ul li:has(> a.nav-store), .main-nav ul li:has(> a.nav-contact) { margin-right: 2px; }
+}
+@media (max-width: 768px) {
+  .main-nav.open a.nav-site, .main-nav.open a.nav-store, .main-nav.open a.nav-contact {
+    display: flex; width: 240px; min-width: 0; height: 52px; padding: 0 !important; font-size: 1.05rem; margin: 0 auto;
+  }
+  .main-nav.open a.nav-site { border: 1px solid rgba(255,255,255,.55) !important; border-radius: 999px !important; }
+  .main-nav.open li:has(> a.nav-site) { margin: 18px 0 0; }
+  .main-nav.open li:has(> a.nav-site), .main-nav.open li:has(> a.nav-store), .main-nav.open li:has(> a.nav-contact) { width: 100%; margin-right: 0; padding: 5px 0; }
+}
