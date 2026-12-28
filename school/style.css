@@ -1081,3 +1081,10 @@ address { font-style: normal; }
   .main-nav.open li:has(> a.nav-site) { margin: 18px 0 0; }
   .main-nav.open li:has(> a.nav-site), .main-nav.open li:has(> a.nav-store), .main-nav.open li:has(> a.nav-contact) { width: 100%; margin-right: 0; padding: 5px 0; }
 }
+/* メニューの文字を折り返さない。1181px以上は間隔を詰める 12/28 */
+.main-nav a { white-space: nowrap; }
+@media (min-width: 1181px) {
+  .main-nav ul { gap: 2px; }
+  .main-nav a { padding: 8px 8px; font-size: .8rem; letter-spacing: .02em; }
+  .main-nav a.nav-site, .main-nav a.nav-store, .main-nav a.nav-contact { min-width: 0; padding: 0 13px !important; }
+}
